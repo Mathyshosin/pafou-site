@@ -1097,6 +1097,171 @@ R : Sur l'écran d'achat de l'app, touche « Restaurer mes achats ».
 
 ---
 
+# Jeu de l'imposteur : les règles pas à pas, 30 paires de mots et 5 variantes
+URL : https://pafouapp.fr/blog/jeu-de-l-intrus-regles/
+Publié le 2026-12-09
+
+Au jeu de l'imposteur, aussi appelé jeu de l'intrus, tous les joueurs reçoivent le même mot secret, sauf un qui reçoit un mot proche sans le savoir. À tour de rôle, chacun donne un indice d'un seul mot. Puis le groupe vote pour éliminer celui qu'il soupçonne. Les autres gagnent s'ils éliminent l'imposteur ; lui gagne s'il tient jusqu'aux deux derniers joueurs.
+
+## C'est quoi, le jeu de l'imposteur ?
+
+Un jeu de déduction où tout le monde reçoit le même mot secret, sauf un joueur qui en reçoit un très proche. Par exemple, cinq joueurs ont « plage » et le sixième a « piscine ». Personne ne sait dans quel camp il est : l'imposteur croit avoir le même mot que les autres, jusqu'à ce que les indices commencent à sonner bizarre.
+
+Selon les groupes, on l'appelle jeu de l'imposteur, jeu de l'intrus ou jeu de l'infiltré. Les règles sont les mêmes.
+
+## Comment préparer une partie ?
+
+Il faut de 4 à 10 joueurs et une façon de distribuer les mots en secret.
+
+- Avec des papiers. Un meneur, qui ne joue pas cette manche, choisit une paire de mots. Il écrit le mot principal sur tous les papiers sauf un, le mot voisin sur le dernier, plie et distribue. Le meneur change à chaque manche.
+
+- Par message. Le meneur envoie son mot à chacun en message privé. Plus rapide, et aucune écriture à reconnaître.
+
+- Avec une application. Undercover, par exemple, est une application qui attribue à chaque joueur un mot secret et un rôle caché. Plus besoin de meneur : tout le monde joue.
+
+Combien d'imposteurs ? Un seul de 4 à 6 joueurs, deux de 7 à 10.
+
+## Comment se déroule une manche, pas à pas ?
+
+- Chacun lit son mot en secret et ne le montre à personne.
+
+- Tour d'indices. À tour de rôle, chaque joueur dit un seul mot en rapport avec le sien. Pour « plage » : « sable », « serviette », « été ». Interdit de dire son mot, un mot de la même famille, ou un indice déjà donné.
+
+- Discussion. Deux minutes pour s'accuser et se défendre. « Pourquoi tu as dit carrelage ? »
+
+- Vote. À trois, tout le monde pointe du doigt un suspect. Celui qui reçoit le plus de voix est éliminé et révèle son camp, pas son mot. En cas d'égalité, les joueurs concernés donnent un indice de plus et on revote.
+
+- Nouveau tour avec les joueurs restants, jusqu'à la fin de la manche.
+
+### Qui gagne ?
+
+- Le groupe gagne dès que tous les imposteurs sont éliminés.
+
+- L'imposteur gagne s'il est encore en jeu quand il ne reste que deux joueurs.
+
+Pour jouer en plusieurs manches, compte deux points pour chaque membre du groupe en cas de victoire, et cinq points pour un imposteur qui gagne.
+
+## Comment donner un bon indice ?
+
+Ni trop précis, ni trop vague. C'est là que tout se joue.
+
+- Trop précis (« marée » pour plage) : l'imposteur comprend le mot des autres et s'adapte.
+
+- Trop vague (« eau ») : tu as l'air de te cacher, et c'est toi qu'on élimine.
+
+- Le bon dosage : un indice que seuls ceux qui ont ton mot comprennent vraiment. « Coquillage » pour plage, parce que ça colle mal avec piscine.
+
+Et si tu commences à douter d'être l'imposteur ? Écoute les indices des autres, devine leur mot, et donne des indices qui marchent pour les deux. Ton meilleur allié est le joueur qui parle juste avant toi : rebondis sur son idée.
+
+Fais commencer un joueur différent à chaque tour. Parler en premier est le plus dur, car tu n'as aucun indice pour te situer.
+
+## Quelles paires de mots utiliser ?
+
+Deux mots assez proches pour que les premiers indices collent aux deux, assez différents pour qu'un indice finisse par trahir. Voici 30 paires prêtes à jouer, de la plus simple à la plus piégeuse.
+
+ | | Mot du groupe | Mot de l'imposteur
+
+ | Plage | Piscine
+
+ | Croissant | Brioche
+
+ | Vélo | Trottinette
+
+ | Cinéma | Théâtre
+
+ | Pizza | Quiche
+
+ | Guitare | Violon
+
+ | Zoo | Aquarium
+
+ | Aéroport | Gare
+
+ | Supermarché | Marché
+
+ | Bibliothèque | Librairie
+
+ | Raclette | Barbecue
+
+ | Camping | Festival
+
+ | Dentiste | Coiffeur
+
+ | Mariage | Anniversaire
+
+ | Pompier | Maître-nageur
+
+ | Karaoké | Chorale
+
+ | Marathon | Randonnée
+
+ | Écharpe | Cravate
+
+ | Pique-nique | Buffet
+
+ | Trampoline | Plongeoir
+
+ | Colocation | Internat
+
+ | Sapin | Parasol
+
+ | Métro | Ascenseur
+
+ | Photomaton | Selfie
+
+ | Machine à café | Distributeur
+
+ | Château de sable | Bonhomme de neige
+
+ | Permis de conduire | Baccalauréat
+
+ | Déménagement | Départ en vacances
+
+ | Lundi | Rentrée
+
+ | Réveil | Alarme incendie
+
+Pour créer tes propres paires, pars d'un lieu, d'un plat ou d'un moment de vie, et cherche son « cousin » : même famille, ambiance différente.
+
+## Quelles variantes essayer ?
+
+### 1. Le joueur sans mot
+
+Un joueur reçoit un papier blanc. Il sait qu'il n'a rien et doit improviser ses indices. S'il est éliminé, il a une dernière chance : deviner le mot du groupe pour gagner seul.
+
+### 2. La phrase au lieu du mot
+
+Chaque indice devient une courte phrase commençant par « ça me fait penser à… ». Plus facile pour les débutants et les groupes qui se connaissent peu.
+
+### 3. Le dessin
+
+Chacun ajoute un seul trait sur une feuille commune pour dessiner son mot. L'imposteur se repère au trait qui ne sert à rien.
+
+### 4. Le vote unique
+
+Deux tours d'indices, puis un seul vote. Si le groupe se trompe, l'imposteur gagne tout de suite. Idéal pour des manches de cinq minutes.
+
+### 5. Le gage du démasqué
+
+Le perdant de la manche, imposteur attrapé ou groupe berné, reçoit un gage léger. Le jeu se joue sans alcool : pioche dans notre liste de gages de soirée.
+
+## Quels jeux essayer si tu aimes démasquer un menteur ?
+
+Si le plaisir de ce jeu, pour toi, c'est de repérer qui ment, essaie les jeux de bluff. Dans PAFOU, sur iPhone, La Pyramide repose sur la même tension : tu affirmes à un pote que tu as la bonne carte, et il décide de te croire ou de crier « Menteur ». Elle se joue de 2 à 8, et reste toujours gratuite. La Tournée compte aussi une manche « intrus » parmi ses mini-jeux, chacun sur son téléphone.
+
+Sans application, regarde les règles du jeu du menteur et deux vérités, un mensonge. Et pour comparer les jeux de ce type, vois notre guide des jeux de bluff entre amis.
+
+Q : Combien de joueurs faut-il pour le jeu de l'imposteur ?
+R : De 4 à 10 joueurs. Prévois un seul imposteur de 4 à 6 joueurs, et deux de 7 à 10.
+Q : L'imposteur sait-il qu'il est l'imposteur ?
+R : Non, pas au début. Il reçoit un mot proche de celui des autres et le découvre peu à peu en écoutant les indices. Seul le joueur sans mot, dans la variante, sait qu'il est à part.
+Q : Comment jouer au jeu de l'imposteur sans application ?
+R : Un meneur choisit une paire de mots et les distribue sur des papiers pliés ou par message privé. Il ne joue pas cette manche, et le rôle tourne à la suivante.
+Q : Que se passe-t-il en cas d'égalité au vote ?
+R : Les joueurs à égalité donnent chacun un indice supplémentaire, puis le groupe revote entre eux.
+
+---
+
 # Jeux d'anniversaire pour adultes : 10 idées autour de la personne fêtée
 URL : https://pafouapp.fr/blog/jeux-anniversaire-adulte/
 Publié le 2026-12-08
